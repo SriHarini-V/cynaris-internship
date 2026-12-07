@@ -1,0 +1,161 @@
+
+:root {
+    --primary: #7952c7;
+    --background: #f8f7fc;
+    --text: #25213b;
+    --card: #ffffff;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    scroll-behavior: smooth;
+    transition: background 0.4s, color 0.4s;
+}
+
+.dark-theme {
+    --background: #171525;
+    --text: #f5f0ff;
+    --card: #27243a;
+}
+
+.dark-theme .navbar,
+.dark-theme .hero-card,
+.dark-theme .feature-card {
+    background: var(--card);
+}
+
+.dark-theme .nav-links a,
+.dark-theme .hero-content p,
+.dark-theme .feature-card p,
+.dark-theme .hero-card p {
+    color: #d2cce0;
+}
+
+.dark-theme .progress-bar {
+    background: #454052;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: background 0.4s;
+}
+
+.hero-content h1::before {
+    content: "✦ ";
+    color: var(--primary);
+    font-size: 25px;
+}
+
+.hero-content h1 span::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 5px;
+    background: var(--primary);
+    border-radius: 10px;
+    margin-top: 8px;
+}
+
+.spinner {
+    width: 55px;
+    height: 55px;
+    margin: auto;
+    border: 6px solid #e5dcf7;
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.progress-fill {
+    animation: progressAnimation 2s ease-in-out;
+}
+
+@keyframes progressAnimation {
+    from {
+        width: 0;
+    }
+    to {
+        width: 80%;
+    }
+}
+
+.feature-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: var(--primary);
+}
+
+.feature-card:hover {
+    box-shadow: 0 15px 30px #7952c725;
+}
+
+.btn,
+button {
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover,
+button:hover {
+    transform: scale(1.05);
+    background: #5f3ca6;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-card {
+        padding: 30px 20px;
+    }
+}
