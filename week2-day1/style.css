@@ -1,0 +1,171 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7fc;
+    color: #25213b;
+}
+
+a {
+    text-decoration: none;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+}
+
+.navbar h2 {
+    color: #7952c7;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #444;
+    font-weight: 600;
+}
+
+button {
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: #7952c7;
+    color: white;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 450px;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    color: #7952c7;
+}
+
+.hero-content p {
+    line-height: 1.7;
+    color: #777;
+}
+
+.tag {
+    color: #7952c7 !important;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #7952c7;
+    color: white;
+    border-radius: 8px;
+}
+
+.hero-card {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px #00000012;
+}
+
+.hero-card h3 {
+    margin: 20px 0 10px;
+}
+
+.hero-card p {
+    color: #777;
+}
+
+.features {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.features h2,
+.progress-section h2 {
+    margin-bottom: 35px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    padding: 35px 25px;
+    background: white;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.feature-card p {
+    color: #777;
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.progress-section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.progress-bar {
+    max-width: 600px;
+    height: 15px;
+    margin: 25px auto 10px;
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 80%;
+    background: #7952c7;
+    border-radius: 20px;
+}
+
+footer {
+    padding: 25px;
+    background: #25213b;
+    color: white;
+    text-align: center;
+}
